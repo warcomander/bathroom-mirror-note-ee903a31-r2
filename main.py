@@ -4,7 +4,8 @@
 The note is left for a partner who is about to be conned by the
 cat: Miso was already fed at 6, whatever starving-since-2019 act
 she performs next. The warmth is in the act itself — someone got
-up, fed the cat, and left a warning plus a good-luck wish behind.
+up first, fed the cat, and left a warning plus a good-luck wish
+behind, so the first thing read that morning is care, not a con.
 """
 
 from pathlib import Path
